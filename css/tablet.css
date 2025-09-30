@@ -1,0 +1,8 @@
+/* =======================
+   Tablet (601px–900px)
+   ======================= */
+article{padding: 1.25rem 1.5rem;}
+h1{font-size: 2.25rem;}
+/* Two-column layout using inline-block (no Flexbox) */
+.about-media{width: 40%; padding-right: 1rem;}
+.about-text{width: 58%;}

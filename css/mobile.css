@@ -1,0 +1,6 @@
+/* =======================
+   Mobile (<=600px)
+   ======================= */
+article{padding: 1rem;}
+h1{font-size: 1.75rem;}
+.about-media, .about-text{width: 100%;}

@@ -1,0 +1,67 @@
+/* =======================
+   Base Styles (All Sizes)
+   ======================= */
+:root{
+  /* Color scheme from Adobe Color (replace with your final choices) */
+  --c-bg: #0f172a;
+  --c-surface: #111827;
+  --c-text: #e5e7eb;
+  --c-accent: #60a5fa;
+  --c-accent-2: #a78bfa;
+}
+
+*{box-sizing: border-box;}
+html, body{margin:0; padding:0; font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, sans-serif; color: var(--c-text); background: var(--c-bg); line-height: 1.6;}
+
+header, nav, main, article, section, footer{display:block;}
+
+.hero{
+  /* Linear gradient + angled linear gradient layered */
+  background:
+    linear-gradient(135deg, var(--c-accent) 0%, transparent 60%),
+    linear-gradient(0deg, rgba(255,255,255,0.05), rgba(255,255,255,0));
+  padding: 3rem 1rem 2rem;
+  text-align: center;
+}
+
+h1{font-size: 2rem; margin: 0 0 0.5rem;}
+h2{font-size: 1.5rem; margin-top: 2rem;}
+h3{font-size: 1.25rem; margin-top: 1.5rem;}
+p{max-width: 70ch;}
+
+.accent{color: var(--c-accent);}
+.tagline{opacity: 0.9;}
+
+.nav{list-style: none; padding: 0; margin: 1rem 0 0; text-align: center;}
+.nav li{display: inline-block; margin: 0 0.5rem;}
+.nav a{color: var(--c-text); text-decoration: none; padding: 0.5rem 0.75rem; border-radius: 999px; border: 1px solid rgba(255,255,255,0.12);}
+.nav a:hover{background: rgba(255,255,255,0.08);}
+
+main{padding: 1rem;}
+article{max-width: 1000px; margin: 0 auto; background: linear-gradient(0deg, rgba(255,255,255,0.02), rgba(255,255,255,0));
+  padding: 1rem 1.25rem; border-radius: 1rem;}
+
+.cta{display: inline-block; margin-top: 1rem; padding: 0.75rem 1rem; border-radius: 0.75rem;
+  background: var(--c-accent); color: #0b1020; text-decoration: none; font-weight: 600;}
+
+.about{}
+.about-media, .about-text{display: inline-block; vertical-align: top; width: 100%;}
+.about-media img{border-radius: 1rem; max-width: 100%; height: auto; display: block;}
+.about-text{padding-top: 1rem;}
+
+.project{padding: 1rem; border: 1px solid rgba(255,255,255,0.08); border-radius: 0.75rem; background: rgba(255,255,255,0.02);}
+.project + .project{margin-top: 1rem;}
+
+.contact-form fieldset{border: 1px solid rgba(255,255,255,0.15); padding: 1rem; border-radius: 0.75rem;}
+.contact-form label{display: block; margin-top: 0.75rem;}
+.contact-form input, .contact-form textarea{
+  width: 100%; padding: 0.6rem 0.7rem; border-radius: 0.5rem; border: 1px solid rgba(255,255,255,0.2);
+  background: #0b1226; color: var(--c-text);
+}
+.contact-form button{margin-top: 1rem; padding: 0.7rem 1rem; border-radius: 0.5rem; border: none; cursor: pointer; background: var(--c-accent-2); color: #0b1020; font-weight: 700;}
+
+footer{margin-top: 2rem; padding: 1rem; text-align: center; color: #cbd5e1; border-top: 1px solid rgba(255,255,255,0.12);}
+footer a{color: var(--c-accent);}
+
+/* Utility */
+.hidden{position: absolute !important; left:-9999px !important;}

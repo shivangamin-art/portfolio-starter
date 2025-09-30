@@ -1,0 +1,11 @@
+/* =======================
+   Laptop (>=901px)
+   ======================= */
+article{padding: 2rem;}
+h1{font-size: 2.5rem;}
+/* Wider two-column layout using inline-block (no Flexbox) */
+.about-media{width: 35%; padding-right: 1.5rem;}
+.about-text{width: 63%;}
+/* Project list as two columns using inline-block */
+.project{display: inline-block; width: 48%; vertical-align: top;}
+.project:nth-child(odd){margin-right: 2%;}

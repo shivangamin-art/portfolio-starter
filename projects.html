@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shivang Amin • Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <!-- Base styles for all viewports -->
+  <link rel="stylesheet" href="css/base.css">
+  <!-- Separate CSS files per viewport (no Flexbox used) -->
+  <link rel="stylesheet" media="screen and (max-width: 600px)" href="css/mobile.css">
+  <link rel="stylesheet" media="screen and (min-width: 601px) and (max-width: 900px)" href="css/tablet.css">
+  <link rel="stylesheet" media="screen and (min-width: 901px)" href="css/laptop.css">
+
+</head>
+<body>
+  <header>
+    <h1>Projects</h1>
+        <nav aria-label="Primary">
+      <ul class="nav">
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="about.html">About Me</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+  </header>
+
+  <main>
+    <article>
+      <p>Here are a few projects from previous semesters and personal practice.</p>
+
+      <section class="project">
+        <h2>Project 1: Title</h2>
+        <p>Two–three lines describing what it does, your role, and skills used.</p>
+      </section>
+
+      <section class="project">
+        <h2>Project 2: Title</h2>
+        <p>Two–three lines describing what it does, your role, and skills used.</p>
+      </section>
+
+      <section class="project">
+        <h2>Project 3: Title</h2>
+        <p>Two–three lines describing what it does, your role, and skills used.</p>
+      </section>
+
+      <section class="project">
+        <h2>Project 4: Title</h2>
+        <p>Two–three lines describing what it does, your role, and skills used.</p>
+      </section>
+
+      <section class="project">
+        <h2>Project 5: Title</h2>
+        <p>Two–three lines describing what it does, your role, and skills used.</p>
+      </section>
+    </article>
+  </main>
+
+      <footer>
+      <p>© <span id="year"></span> Shivang Amin • <a href="mailto:youremail@example.com">youremail@example.com</a></p>
+      <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+      </script>
+    </footer>
+
+</body>
+</html>

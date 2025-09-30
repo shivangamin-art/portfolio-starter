@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shivang Amin • Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <!-- Base styles for all viewports -->
+  <link rel="stylesheet" href="css/base.css">
+  <!-- Separate CSS files per viewport (no Flexbox used) -->
+  <link rel="stylesheet" media="screen and (max-width: 600px)" href="css/mobile.css">
+  <link rel="stylesheet" media="screen and (min-width: 601px) and (max-width: 900px)" href="css/tablet.css">
+  <link rel="stylesheet" media="screen and (min-width: 901px)" href="css/laptop.css">
+
+</head>
+<body>
+  <header class="hero">
+    <h1>Hi, I'm <span class="accent">Shivang Amin</span></h1>
+    <p class="tagline">Aspiring web developer • HTML5 &amp; CSS3</p>
+        <nav aria-label="Primary">
+      <ul class="nav">
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="about.html">About Me</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+  </header>
+
+  <main>
+    <article>
+      <h2>Welcome</h2>
+      <p>
+        This is my personal portfolio website built with semantic HTML and modern, responsive CSS (no Flexbox).
+        Explore my background, view projects, and reach out through the contact form.
+      </p>
+      <a class="cta" href="projects.html">See my work →</a>
+    </article>
+  </main>
+
+      <footer>
+      <p>© <span id="year"></span> Shivang Amin • <a href="mailto:youremail@example.com">youremail@example.com</a></p>
+      <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+      </script>
+    </footer>
+
+</body>
+</html>
